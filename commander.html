@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Yasmine Elleuch" />
+    <title>Commander | Fraizti</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="commander.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-container">
+        <a href="index.html" class="logo">🍓 Fraizti</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="mugs.html">Mugs</a></li>
+          <li><a href="totebags.html">Tote Bags</a></li>
+          <li><a href="stickers.html">Stickers</a></li>
+          <li><a href="commander.html">Commander</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header>
+      <h1>Passer une commande</h1>
+      <p>Remplissez le formulaire ci-dessous</p>
+    </header>
+
+    <div class="content-overlay">
+      <div class="container">
+        <form action="merci.html" method="GET" class="order-form">
+          <!-- Informations personnelles -->
+          <fieldset>
+            <legend>👤 Informations personnelles</legend>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nom">Nom</label>
+                <input
+                  type="text"
+                  id="nom"
+                  name="nom"
+                  placeholder="Votre nom"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="prenom">Prénom</label>
+                <input
+                  type="text"
+                  id="prenom"
+                  name="prenom"
+                  placeholder="Votre prénom"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="exemple@email.com"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="telephone">Téléphone</label>
+              <input
+                type="tel"
+                id="telephone"
+                name="telephone"
+                placeholder="XX XXX XXX"
+              />
+              <small>Format: 8 chiffres</small>
+            </div>
+          </fieldset>
+
+          <!-- Adresse -->
+          <fieldset>
+            <legend>📍 Adresse de livraison</legend>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ville">Ville</label>
+                <select id="ville" name="ville">
+                  <option value="">Choisir une ville...</option>
+                  <option value="tunis">Tunis</option>
+                  <option value="sfax">Sfax</option>
+                  <option value="sousse">Sousse</option>
+                  <option value="ariana">Ariana</option>
+                  <option value="nabeul">Nabeul</option>
+                  <option value="monastir">Monastir</option>
+                  <option value="bizerte">Bizerte</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="codepostal">Code postal</label>
+                <input
+                  type="text"
+                  id="codepostal"
+                  name="codepostal"
+                  placeholder="3000"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="adresse">Adresse complète</label>
+              <textarea
+                id="adresse"
+                name="adresse"
+                rows="3"
+                placeholder="Rue, immeuble, appartement..."
+              ></textarea>
+            </div>
+          </fieldset>
+
+          <!-- Produits -->
+          <fieldset>
+            <legend>🛍️ Choisissez vos produits</legend>
+
+            <div class="products-selection">
+              <!-- Mugs -->
+              <details class="category-group">
+                <summary>Mugs 🍵</summary>
+                <div class="items-grid">
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="mug1" />
+                    <img src="images/mugs/1.jpg" alt="Mug 1" />
+                    <span>Mug Strawberry</span>
+                    <strong>33 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="mug2" />
+                    <img src="images/mugs/2.jpg" alt="Mug 2" />
+                    <span>Mug Midnight</span>
+                    <strong>35 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="mug3" />
+                    <img src="images/mugs/3.jpg" alt="Mug 3" />
+                    <span>Mug Cherry</span>
+                    <strong>36 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="mug4" />
+                    <img src="images/mugs/4.jpg" alt="Mug 4" />
+                    <span>Mug Forest</span>
+                    <strong>33 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="mug5" />
+                    <img src="images/mugs/5.jpg" alt="Mug 5" />
+                    <span>Mug Ocean</span>
+                    <strong>33 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="mug6" />
+                    <img src="images/mugs/6.jpg" alt="Mug 6" />
+                    <span>Mug Sunshine</span>
+                    <strong>35 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="mug7" />
+                    <img src="images/mugs/7.jpg" alt="Mug 7" />
+                    <span>Mug Eclipse</span>
+                    <strong>36 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="mug8" />
+                    <img src="images/mugs/8.jpg" alt="Mug 8" />
+                    <span>Mug Cloud</span>
+                    <strong>33 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+                </div>
+              </details>
+
+              <!-- Tote Bags -->
+              <details class="category-group">
+                <summary>Tote Bags 🛍️</summary>
+                <div class="items-grid">
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="tote1" />
+                    <img src="images/totebags/1.jpg" alt="Tote 1" />
+                    <span>Tote Classic</span>
+                    <strong>25 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="tote2" />
+                    <img src="images/totebags/2.jpg" alt="Tote 2" />
+                    <span>Tote Floral</span>
+                    <strong>28 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="tote3" />
+                    <img src="images/totebags/3.jpg" alt="Tote 3" />
+                    <span>Tote Marine</span>
+                    <strong>30 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="tote4" />
+                    <img src="images/totebags/4.jpg" alt="Tote 4" />
+                    <span>Tote Minimal</span>
+                    <strong>27 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="tote5" />
+                    <img src="images/totebags/5.jpg" alt="Tote 5" />
+                    <span>Tote Coloré</span>
+                    <strong>32 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="tote6" />
+                    <img src="images/totebags/6.jpg" alt="Tote 6" />
+                    <span>Tote Vintage</span>
+                    <strong>29 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="tote7" />
+                    <img src="images/totebags/7.jpg" alt="Tote 7" />
+                    <span>Tote Art</span>
+                    <strong>31 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="tote8" />
+                    <img src="images/totebags/8.jpg" alt="Tote 8" />
+                    <span>Tote Sport</span>
+                    <strong>26 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="tote9" />
+                    <img src="images/totebags/9.jpg" alt="Tote 9" />
+                    <span>Tote Élégant</span>
+                    <strong>35 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+                </div>
+              </details>
+
+              <!-- Stickers -->
+              <details class="category-group">
+                <summary>Stickers 🎨</summary>
+                <div class="items-grid">
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="sticker1" />
+                    <img src="images/stickers/1.jpg" alt="Sticker 1" />
+                    <span>Pack Fruité</span>
+                    <strong>10 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="sticker2" />
+                    <img src="images/stickers/2.jpg" alt="Sticker 2" />
+                    <span>Pack Animaux</span>
+                    <strong>12 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="sticker3" />
+                    <img src="images/stickers/3.jpg" alt="Sticker 3" />
+                    <span>Pack Motivation</span>
+                    <strong>15 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="sticker4" />
+                    <img src="images/stickers/4.jpg" alt="Sticker 4" />
+                    <span>Pack Voyage</span>
+                    <strong>14 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+
+                  <label class="item-label">
+                    <input type="checkbox" name="produits" value="sticker5" />
+                    <img src="images/stickers/5.jpg" alt="Sticker 5" />
+                    <span>Pack Art</span>
+                    <strong>13 DT</strong>
+                    <input
+                      type="number"
+                      min="0"
+                      max="10"
+                      value="0"
+                      class="qty-input"
+                    />
+                  </label>
+                </div>
+              </details>
+            </div>
+          </fieldset>
+
+          <!-- Commentaire -->
+          <fieldset>
+            <legend>💬 Commentaire (optionnel)</legend>
+            <div class="form-group">
+              <textarea
+                name="commentaire"
+                rows="4"
+                placeholder="Instructions spéciales pour la livraison..."
+              ></textarea>
+            </div>
+          </fieldset>
+
+          <!-- Boutons -->
+          <div class="form-actions">
+            <button type="submit" class="btn btn-large">
+              ✅ Confirmer la commande
+            </button>
+            <button type="reset" class="btn btn-outline">
+              ❌ Réinitialiser
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Fraizti - Tous droits réservés</p>
+    </footer>
+  </body>
+</html>

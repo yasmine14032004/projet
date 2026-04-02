@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="Yasmine Elleuch" />
+    <meta name="description" content="Merci pour votre commande" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Merci ! | Fraizti</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="merci.css" />
+  </head>
+  <body>
+    <div
+      class="content-overlay"
+      style="
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: calc(100vh - 100px);
+      "
+    >
+      <div class="thank-you-card">
+        <!-- GIF animé -->
+        <div class="gif-container">
+          <img src="images/merci.gif" alt="Merci animation" />
+        </div>
+
+        <h1>Merci pour votre commande !</h1>
+        <p>
+          Nous avons bien reçu votre commande et nous la préparons avec soin.
+        </p>
+        <p>Nous apprécions votre confiance 😄</p>
+
+        <!-- Audio MP3 -->
+        <div class="audio-container">
+          <p>🎵 Écoutez notre message de remerciement :</p>
+          <audio controls>
+            <source src="multimedia/merci.mp3" type="audio/mpeg" />
+            Votre navigateur ne supporte pas l'audio.
+          </audio>
+        </div>
+
+        <!-- Vidéo -->
+        <div class="video-container">
+          <p>🎥 Regardez notre vidéo de remerciement :</p>
+          <video
+            controls
+            width="100%"
+            style="max-width: 500px; border-radius: 12px"
+          >
+            <source src="multimedia/merci.mp4" type="video/mp4" />
+            Votre navigateur ne supporte pas la vidéo.
+          </video>
+        </div>
+
+        <div class="order-info">
+          <p>📧 <strong>Email :</strong> boutique14032004@gmail.com</p>
+          <p>📱 <strong>Téléphone :</strong> +216 00 000 000</p>
+        </div>
+
+        <a href="index.html" class="btn">← Retour à l'accueil</a>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Fraizti - Tous droits réservés</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+/* Styles spécifiques pour la page Mugs */
+
+.mugs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.mug-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  text-align: center;
+}
+
+.mug-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.mug-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: var(--transition);
+}
+
+.mug-card:hover img {
+  transform: scale(1.05);
+}
+
+.mug-details {
+  padding: 1.5rem;
+}
+
+.mug-details h3 {
+  color: var(--text);
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.stars {
+  color: #ffa502;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+}
+
+.mug-details ul {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-light);
+  padding: 0 1rem;
+}
+
+.mug-details ul li {
+  padding: 0.3rem 0;
+  border-bottom: 1px dashed #eee;
+}
+
+.mug-details ul li:last-child {
+  border-bottom: none;
+}
+
+.mug-details .price {
+  font-size: 1.5rem;
+  color: var(--primary);
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+.mug-details .btn {
+  width: 100%;
+  margin-top: 0.5rem;
+}
